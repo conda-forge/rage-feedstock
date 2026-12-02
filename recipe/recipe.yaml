@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.12.1"
+  version: "0.13.0"
 
 package:
   name: rage
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/str4d/rage/archive/v${{ version }}.tar.gz
-  sha256: 3684e7e269a677180db116cb8115b008ea462dbb6f223f6983dd6750a863afaa
+  sha256: de27faca0514d83d89ab42cd52657e263b0e0b4434accb621cf571df6a803ff8
 
 build:
   number: 0
